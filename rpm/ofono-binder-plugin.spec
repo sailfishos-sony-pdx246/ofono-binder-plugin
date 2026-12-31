@@ -4,6 +4,8 @@ Version: 1.1.28
 Release: 1
 Summary: Binder based ofono plugin
 License: GPLv2
+# The vendor of the package in Sailfish OS: zypper up keeps to the installed package's vendor
+Vendor: meego
 URL: https://github.com/mer-hybris/ofono-binder-plugin
 Source: %{name}-%{version}.tar.bz2
 
